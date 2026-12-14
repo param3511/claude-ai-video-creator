@@ -31,3 +31,4 @@ The skill does not itself provide a video model, API key, editing application, o
 ## License
 MIT.
 # claude-ai-video-creator
+# claude-ai-video-creator
